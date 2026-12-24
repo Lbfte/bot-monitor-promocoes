@@ -1,17 +1,7 @@
 {
-  "last_post_id": 133854,
+  "last_post_id": 133864,
   "update_offset": 0,
   "seen": [
-    "29444d5f22c2bf87",
-    "20866cff040e54bc",
-    "5427c0561d51d574",
-    "de6b94b97d68188b",
-    "58cc3716aaaf9905",
-    "ab2713b7314da21c",
-    "f52a030fd8f4de7b",
-    "6fa4198bc3bca6bc",
-    "d6bfa380997c3c3b",
-    "d085d3dc6b413d3d",
     "524571cae9d49766",
     "eeb2b1081dc76d61",
     "8883c0fbe73d4862",
@@ -501,7 +491,17 @@
     "be08bdefc14a8037",
     "868e1dbed00bbdb6",
     "58a112f523a2cb70",
-    "e10764045286ac5e"
+    "e10764045286ac5e",
+    "4007d38295e9465f",
+    "b32baeac7ffcd7ef",
+    "0b80ac94aab27545",
+    "d5e846fa7be4afb5",
+    "38edf0da4d135bf2",
+    "69c303d2460339c6",
+    "4851848516f20794",
+    "c5f3239fc93618dc",
+    "d68c9de355e28b91",
+    "ce8e4216064ec7c4"
   ],
-  "updated_at": "2026-12-24T08:04:59+00:00"
+  "updated_at": "2026-12-24T15:38:54+00:00"
 }
